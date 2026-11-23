@@ -11,7 +11,12 @@ As of now, I finished researching many unknown technologies and researching many
 
 ## Skills
 
-A skill that I learned during the expensive of researching is 
+A skill that I learned during the expensive of researching is **time management**. Time management is one of the things I really had to get through because of how busy my life can get at certain times and even when holidays come. Additionally, I have 2 clubs that I am in, and juggling an additional class on Wednesday which is Model UN. Now, I decide to do homework and get a head start when it is assigned, which makes me more calmer and stressed-relieved. 
+
+## Conclusion
+
+To come to an end, I;ve been preparing myself for success and both mentally & physically prepared for the next freedom Mondays to come. My researching skills, hardware, and technologies have been a positive factor to my engineering design process because it's been going smoothly. 
+
 [Previous](entry01.md) | [Next](entry03.md)
 
 [Home](../README.md)
