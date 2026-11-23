@@ -15,7 +15,7 @@ A skill that I learned during the expensive of researching is **time management*
 
 ## Conclusion
 
-To come to an end, I;ve been preparing myself for success and both mentally & physically prepared for the next freedom Mondays to come. My researching skills, hardware, and technologies have been a positive factor to my engineering design process because it's been going smoothly. 
+To come to an end, I’ve been preparing myself for success and both mentally & physically prepared for the next freedom Mondays to come. My researching skills, hardware, and technologies have been a positive factor to my engineering design process because it's been going smoothly. 
 
 [Previous](entry01.md) | [Next](entry03.md)
 
