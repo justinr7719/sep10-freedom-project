@@ -122,5 +122,17 @@ Financial math is using math to solve money-related problems. To elaborate, it h
    * Checks bills and separates worn out or damaged ones
    * Helps keep cash organized and makes handling money a bit easier
 ## Part B: possible future technology.
-* Idea
-  * Detail
+
+AI BUDDY WATCH
+
+- Helps improve efficiency 
+- Can be carried within a little watch
+- Can calculate money if you scan your checks
+- Can be easily accessed
+- Holds your checks within the watch
+- Checks time and has deadlines for your goals 
+- Has different watch colors and fully customizable
+- You can ask it questions anywhere and at anytime
+- A little pricey
+- Shows a holographic graph of your checks
+
