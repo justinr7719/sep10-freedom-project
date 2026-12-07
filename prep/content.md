@@ -31,7 +31,7 @@ Financial math is using math to solve money-related problems. To elaborate, it h
        
  * The third app I reviewed was [Akaunting](https://akaunting.com)
 
-      <img width="208" height="276" alt="image" src="https://github.com/user-attachments/assets/2ec71091-704f-4747-8697-74c0f2137760"/>
+      <img width="228" height="248" alt="image" src="https://github.com/user-attachments/assets/2ec71091-704f-4747-8697-74c0f2137760"/>
 
      * Used for small businesses
      * Uses "Client Portal" as a way to share the transactions and invoices with your clients.
