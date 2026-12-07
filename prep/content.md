@@ -141,5 +141,5 @@ AI BUDDY WATCH
 - You can be able to chat using your fingers or using your voice
 - Voice access will be enabled at the beginning of unboxing your watch
 - No other apps besides its only purpose
-- 
+  
 <img width="228" height="248" alt="ai-buddy-watch" src="https://github.com/user-attachments/assets/6ca4ddab-fe8a-435f-9504-b8facc9be800" />
