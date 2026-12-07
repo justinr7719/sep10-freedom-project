@@ -135,4 +135,6 @@ AI BUDDY WATCH
 - You can ask it questions anywhere and at anytime
 - A little pricey
 - Shows a holographic graph of your checks
-
+- Can be helpful if your making a financial decision on the spot
+- Its size can be adjusted base on your wrist size
+- Has access to your bank account
