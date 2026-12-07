@@ -138,3 +138,6 @@ AI BUDDY WATCH
 - Can be helpful if your making a financial decision on the spot
 - Its size can be adjusted base on your wrist size
 - Has access to your bank account
+- You can be able to chat using your fingers or using your voice
+- Voice access will be enabled at the beginning of unboxing your watch
+- No other apps besides its only purpose
